@@ -61,6 +61,6 @@ Senior engineers can find detailed architectural trade-offs in the [DECISIONS.md
 
 ### Installation
 ```bash
-git clone [https://github.com/yourusername/omni-bridge.git](https://github.com/yourusername/omni-bridge.git)
+git clone [https://github.com/shah48l/omni-bridge.git](https://github.com/shah48l/omni-bridge.git)
 cd omni-bridge
 pip install -r requirements.txt
